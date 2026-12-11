@@ -1,3 +1,4 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WalzLabCode/GJB2_ChromatogramAnalyzer/blob/main/GJB2_Sanger_Chromatogram_Analyzer.ipynb)
 # GJB2 Sanger Chromatogram Analyzer
 
 ## Overview
